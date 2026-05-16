@@ -1,6 +1,14 @@
 # XGBoost Student Score Predictor
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://xgboost-score-predictor-owypx692zb6a7knrqwqkq2.streamlit.app/)
+
 > A production-ready machine learning web application that predicts student academic performance using an optimised XGBoost Regressor. Built with Streamlit and deployed with a premium dark-mode dashboard UI.
+
+---
+
+## 🚀 Live Demo
+
+🔗 **[https://xgboost-score-predictor-owypx692zb6a7knrqwqkq2.streamlit.app/](https://xgboost-score-predictor-owypx692zb6a7knrqwqkq2.streamlit.app/)**
 
 ---
 
@@ -110,7 +118,7 @@ Utility helpers:
 ## Requirements
 
 - Python 3.9+
-- See `requirements.txt` for exact package versions.
+- See `requirements.txt` for minimum package versions (compatible with Streamlit Cloud).
 
 ---
 
